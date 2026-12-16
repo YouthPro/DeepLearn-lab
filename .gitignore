@@ -1,0 +1,18 @@
+cat << 'EOF' > .gitignore
+# 虚拟环境
+venv/
+.venv/
+
+# PDF 文件（如需保留某个特定小 PDF，可在下一行加 !文件名.pdf）
+*.pdf
+
+# Windows 跨系统复制产生的元数据
+*:Zone.Identifier
+*Zone.Identifier
+
+# Python 与编辑器缓存
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+EOF

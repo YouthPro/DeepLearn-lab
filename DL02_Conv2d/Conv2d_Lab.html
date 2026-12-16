@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DL 02 · 追踪一个输出元素</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172c3d;background:#f3f6f7;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}button,select{font:inherit;color:inherit;cursor:pointer}button{background:#fff;border:1px solid #c9d6de;border-radius:7px}button:hover{border-color:#008376}button:focus-visible,select:focus-visible{outline:3px solid #e4992a}main{max-width:1200px;margin:auto;padding:24px 26px 36px}
+.kicker,.eyebrow{font:700 12px/1.5 Consolas,monospace;letter-spacing:1.5px;color:#067569}header{display:flex;align-items:center;justify-content:space-between;gap:15px}h1{font-size:clamp(24px,3vw,32px);margin:4px 0;letter-spacing:-.5px}h2{font-size:17px;margin:0 0 7px}p{margin:5px 0}small,.sub{color:#526779;font-size:13px}#reset{padding:8px 16px;white-space:nowrap}.controls{display:flex;flex-wrap:wrap;gap:10px 17px;background:#142e41;color:white;padding:14px 18px;border-radius:13px;margin:20px 0 14px}label{display:flex;align-items:center;gap:8px;font-size:14px}select{border:1px solid #4c6b7d;background:#224559;color:white;border-radius:6px;padding:6px 8px;font:600 15px Consolas,monospace}.hint{color:#d1e3eb;align-self:center;font-size:13px;margin-left:auto}
+.layout{display:grid;grid-template-columns:1.22fr 1fr .97fr;gap:13px}.panel{min-width:0;background:white;border-radius:14px;border:1px solid #d7e1e6;padding:19px 19px 16px}code,.mono,.grid,.channels,.big{font-family:Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}.grid{display:grid;gap:3px;margin:15px auto;max-width:395px}#x{grid-template-columns:repeat(9,1fr)}.cell{min-width:0;aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#edf2f5;border:1px solid transparent;border-radius:5px;font-size:clamp(12px,1.2vw,16px);padding:0}.pad{background:#f9fafb;color:#8193a1;border-color:#dfe6eb;border-style:dashed}.hit,.channels .active,.grid .selected{background:#007d6e;color:white;font-weight:700}.pad.hit{background:#d1efe9;border:1px dashed #007d6e;color:#0a6157}.channels{display:flex;gap:6px;margin-top:12px}.channels button{flex:1;min-width:0;padding:5px 2px}.channels button:disabled{color:#98a6b1;background:#f7f9fa;border-color:#e7edf1;cursor:default;text-decoration:line-through}.channels button:not(:disabled):not(.active){color:#00695e;background:#e3f4ee;border-color:#abd9ce}
+#k{grid-template-columns:repeat(3,1fr);max-width:218px;margin:13px auto 15px}#k .cell{aspect-ratio:1.32;display:flex;flex-direction:column;line-height:1.3;background:#fff3df;color:#80541e;font-size:16px;font-weight:bold}#k small{font-size:12px;color:#865d29;font-weight:400;white-space:nowrap}#y{max-width:260px;margin:16px auto}#y .cell{aspect-ratio:1.48;font-size:15px;border-color:#cbdae2}#y button:hover{border-color:#008376;background:#d2eee9;color:#00675f}.sumline{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:14px}.sumline.active{color:#007268;font-weight:700}.total{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-radius:9px;background:#e2f4ef;color:#045f56;margin:14px 0 9px}.big{font-size:26px;font-weight:700}.strip{margin-top:14px;display:grid;grid-template-columns:1.4fr 1fr;gap:13px}.formula{margin:8px 0;padding:8px 10px;background:#f0f4f7;font:14px/1.65 Consolas,monospace;border-radius:6px;overflow-wrap:anywhere}.eyebrow{font-size:11px;margin-bottom:3px}summary{cursor:pointer;font-weight:600}details{margin:10px 0 0}.legend{display:inline-block;background:#007d6e;width:10px;height:10px;border-radius:2px;vertical-align:middle}footer{margin-top:16px;font-size:13px;color:#617281}#questions{padding-left:20px;margin:7px 0 0}li{margin-bottom:6px}
+@media(max-width:935px){.layout{grid-template-columns:1fr 1fr}.panel.end{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{margin:0}.strip{grid-template-columns:1fr}}@media(max-width:650px){main{padding:16px 12px}.layout,.panel.end{display:block}.panel{margin-bottom:12px;padding:16px}.strip{display:block}.controls{gap:9px 14px;padding:12px}.grid .cell{font-size:14px}header{align-items:flex-start}#reset{padding:5px 7px;font-size:13px}.sub{font-size:13px}h1{font-size:22px}}
+</style></head>
+<body><main>
+<header><div><div class="kicker">DEEP LEARNING　 /　02　·　CONV2D</div><h1>追踪一个输出元素</h1><p class="sub">先点右侧输出格，再切换左侧输入通道。观察哪些数字进入了同一个乘加和。</p></div><button id="reset">恢复手算题</button></header>
+<div class="controls">
+<label>分组 G <select id="g"><option>1</option><option selected>2</option><option>4</option></select></label>
+<label>输出通道 o <select id="o"></select></label>
+<label>步幅 S <select id="stride"><option>1</option><option selected>2</option></select></label>
+<label>填充 P <select id="padding"><option>0</option><option selected>1</option></select></label>
+<label>行膨胀率 Dₕ <select id="dh"><option>1</option><option selected>2</option></select></label>
+<div class="hint">固定核 2 × 3　·　D_w = 1　·　索引从 0 开始</div>
+</div>
+<div class="layout">
+<section class="panel"><div class="eyebrow">01　/　INPUT</div><h2>输入 X　<span class="sub">1 × 4 × 5 × 7</span></h2><div class="channels" id="channels"></div><div id="x" class="grid"></div><div id="xcap" class="mono"></div><p class="sub"><span class="legend"></span> 当前采样点　 ·　虚线格为补零区</p><p class="sub" id="which"></p></section>
+<section class="panel"><div class="eyebrow">02　/　KERNEL</div><h2 id="wtitle"></h2><div id="wcap" class="sub"></div><div id="k" class="grid"></div><div id="partials"></div><div class="total" aria-live="polite"><span class="mono" id="target"></span><span class="big" id="result"></span></div><p class="sub">小字是输入 × 权重，大字是积。所有可见通道的贡献相加后，偏置只加一次。</p></section>
+<section class="panel end"><div><div class="eyebrow">03　/　OUTPUT</div><h2 id="ytitle"></h2><div id="y" class="grid"></div></div><div><p class="sub">选择任意输出格，比较边界和中心。</p><div class="formula" id="shape"></div><p class="sub" id="count"></p></div></section>
+</div>
+<div class="strip"><section class="panel"><h2>从输出坐标找回输入</h2><div id="ij" class="formula"></div><p class="sub">h 和 w 是原图坐标。越过原图边界的项取零。改变 G 后，组内通道 q 会重新编号，演示权重也按 q 生成。</p><details><summary>展开数据生成规则</summary><div class="formula">X[0,c,h,w] = (2c + 3h + w) % 7 − 3<br>W[o,q,r,s] = (o + q + 2r + s) % 5 − 2<br>b[o] = o − 3</div></details></section>
+<section class="panel"><h2>先预测，再拨动参数</h2><ol id="questions"><li>恢复手算题，把 o 从 5 改成 3。哪些输入通道变灰？</li><li>把 G 改成 4。输出通道 4 和 5 分别读取谁？</li><li>恢复后把 Dₕ 改成 1。采样点数和输出高度如何变化？</li></ol></section></div>
+<footer>DL 02　·　多通道互相关练习　 /　按单张图计 MAC，补零位置也计入。此页可离线使用。</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), list=n=>Array.from({length:n},(_,i)=>i);
+for(let o=0;o<8;o++)el('o').add(new Option(o,o));
+let i=1,j=2,c=2;
+const sx=(c,h,w)=>h<0||h>=5||w<0||w>=7?0:(2*c+3*h+w)%7-3;
+const wt=(o,q,r,s)=>(o+q+2*r+s)%5-2;
+function draw(){
+ const [G,o,S,P,D]=['g','o','stride','padding','dh'].map(id=>+el(id).value);
+ const E=1+D, H=Math.floor((5+2*P-E)/S)+1,W=Math.floor((7+2*P-3)/S)+1;
+ i=Math.min(i,H-1);j=Math.min(j,W-1);
+ const group=Math.floor(o/(8/G)),Cin=4/G,base=group*Cin;
+ if(c<base||c>=base+Cin)c=base;
+ const q=c-base,h0=i*S-P,w0=j*S-P;
+ const mul=(a,b,t,r,s)=>sx(base+t,a*S-P+r*D,b*S-P+s)*wt(o,t,r,s);
+ const sum=arr=>arr.reduce((s,x)=>s+x,0);
+ const part=(a,b,t)=>sum(list(6).map(z=>mul(a,b,t,Math.floor(z/3),z%3)));
+ const y=(a,b)=>sum(list(Cin).map(t=>part(a,b,t)))+o-3;
+ el('channels').innerHTML=list(4).map(a=>'<button data-c="'+a+'" class="'+(a===c?'active':'')+'" '+(a<base||a>=base+Cin?'disabled':'')+'>c = '+a+'</button>').join('');
+ el('channels').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{c=+btn.dataset.c;draw();el('channels').children[c].focus()});
+ el('x').style.gridTemplateColumns='repeat('+(7+2*P)+',1fr)';
+ let cells='';
+ for(let a=-P;a<5+P;a++)for(let b=-P;b<7+P;b++){
+  const flag=(a===h0||a===h0+D)&&b>=w0&&b<w0+3,pad=a<0||a>=5||b<0||b>=7;
+  cells+='<div title="h='+a+', w='+b+'" class="cell '+(flag?'hit ':'')+(pad?'pad':'')+'">'+sx(c,a,b)+'</div>';
+ }
+ el('x').innerHTML=cells;el('xcap').textContent='h ∈ {'+h0+', '+(h0+D)+'}    w ∈ {'+w0+', '+(w0+1)+', '+(w0+2)+'}';
+ el('which').textContent='组号 '+group+' 读取 c = '+list(Cin).map(t=>t+base).join('、')+'。当前 c = '+c+' 对应核内 q = '+q+'。';
+ el('wtitle').textContent='权重 W['+o+', '+q+', :, :]';
+ el('wcap').textContent='完整形状　8 × '+Cin+' × 2 × 3';
+ el('k').innerHTML=list(6).map(z=>{const r=Math.floor(z/3),s=z%3;return '<div class="cell"><small>'+sx(c,h0+r*D,w0+s)+' × '+wt(o,q,r,s)+'</small>'+mul(i,j,q,r,s)+'</div>'}).join('');
+ el('partials').innerHTML=list(Cin).map(t=>'<div class="sumline '+(q===t?'active':'')+'"><span>通道 '+(t+base)+'　·　q = '+t+'</span><b>'+part(i,j,t)+'</b></div>').join('')+'<div class="sumline"><span>偏置 b['+o+']</span><b>'+(o-3)+'</b></div>';
+ el('target').textContent='Y[0,'+o+','+i+','+j+']';el('result').textContent=y(i,j);
+ el('ytitle').textContent='输出 Y　1 × 8 × '+H+' × '+W;
+ el('y').style.gridTemplateColumns='repeat('+W+',1fr)';
+ el('y').innerHTML=list(H*W).map(z=>{const a=Math.floor(z/W),b=z%W;return '<button title="i='+a+', j='+b+'" class="cell '+(i===a&&j===b?'selected':'')+'">'+y(a,b)+'</button>'}).join('');
+ Array.from(el('y').children).forEach((btn,z)=>btn.onclick=()=>{i=Math.floor(z/W);j=z%W;draw();el('y').children[z].focus()});
+ el('shape').innerHTML='Hₒ = ⌊(5 + '+2*P+' − '+E+') / '+S+'⌋ + 1 = '+H+'<br>Wₒ = ⌊(7 + '+2*P+' − 3) / '+S+'⌋ + 1 = '+W;
+ el('count').textContent='每点 '+6*Cin+' MAC　·　全层 '+(H*W*8*6*Cin).toLocaleString('en-US')+' MAC。含偏置参数量 '+(8*6*Cin+8)+'。';
+ el('ij').innerHTML='h = '+i+' × '+S+' − '+P+' + r × '+D+'　　r ∈ {0,1}<br>w = '+j+' × '+S+' − '+P+' + s　　s ∈ {0,1,2}<br>c = '+group+' × '+Cin+' + q';
+}
+function reset(){el('g').value=2;el('o').value=5;el('stride').value=2;el('padding').value=1;el('dh').value=2;i=1;j=2;c=2;draw()}
+document.querySelectorAll('select').forEach(d=>d.onchange=draw);el('reset').onclick=reset;reset();
+</script></body></html>
