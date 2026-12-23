@@ -1,0 +1,513 @@
+﻿word,truth,prediction,edits,phones,letters
+bellinghausen,B EH L IH NG HH AW Z AH N,B EH L L IH N AH AH S N,6,10,13
+churchyard,CH ER CH Y AA R D,K R K R D,5,7,10
+aberration,AE B ER EY SH AH N,AA B ER R AE T IH AH N,5,7,10
+beiersdorf,B AY R Z D AO R F,B EH IH ER S D R F,5,8,10
+humorless,HH Y UW M ER L AH S,HH UW M AO R L S Z,5,8,9
+executing,EH K S AH K Y UW T IH NG,EH K EH K AH T IH IH NG,5,10,9
+stallworth,S T AO L W ER TH,S T AE L L AO R T,5,7,10
+shuttleworth,SH AH T AH L W ER TH,S AH T L AO R T,5,8,12
+joffrion,Y OW F R IY AO N,JH AO F F R IH AH N,5,7,8
+mccarthyism,M AH K AA R TH IY IH Z AH M,M K K AA R T IH S M,5,11,11
+cephus,S EH F AH S,K P AH Z,4,5,6
+chariots,CH EH R IY AH T S,K AA R IH OW T S,4,7,8
+residences,R EH Z IH D AH N S IH Z,R EH S IH D N K Z,4,10,10
+unspecified,AH N S P EH S AH F AY D,AH N S P K IH F IH D,4,10,11
+greenshield,G R IY N SH IY L D,G R EH EH N S IH L D,4,8,11
+hellacious,HH EH L EY SH AH S,HH EH L L K OW AH Z,4,7,10
+revitalizing,R IY V AY T AH L AY Z IH NG,R EH V IH T AH L IH Z IH NG NG,4,11,12
+existed,IH G Z IH S T AH D,EH K IH S T D,4,8,7
+jeopardized,JH EH P ER D AY Z D,JH EH OW P AA R D IH Z D,4,8,11
+solicitations,S AH L IH S IH T EY SH AH N Z,S OW L IH K IH T EY T IH AH N Z,4,12,13
+pounced,P AW N S T,P OW AH N D,4,5,7
+unreasoning,AH N R IY Z N IH NG,AH N R AH S AH N IH NG NG,4,8,11
+subconscious,S AH B K AA N SH AH S,S AH B K AH N S OW AH Z,4,9,12
+straightedge,S T R EY T EH JH,S T R AE IH T D G,4,7,12
+weitzen,W AY T S AH N,W EH IH T Z N,4,6,7
+unheralded,AH N HH EH R AH L D IH D,AH N ER AH L D D,4,10,10
+jeanniot,JH IY N IY AH T,JH EH AH N IH OW T,4,6,8
+recycles,R IY S AY K AH L Z,R EH K K L Z,4,8,8
+recertify,R IY S ER T AH F AY,R EH K ER T IH F IY,4,8,9
+reunified,R IY UW N AH F AY D,R EH AH N IH F IH D,4,8,9
+shooting,SH UW T IH NG,S OW OW T IH IH NG,4,5,8
+countervail,K AW N T ER V EY L,K OW AH N T ER V AH IH L,4,8,11
+vindication,V IH N D AH K EY SH AH N,V IH N D IH K AE T IH AH N,4,10,11
+villalon,V IY L AA L AO N,V IH L L AH L AH N,4,7,8
+angriness,AE NG G R IY N EH S,AE N G R IH N Z Z,4,8,9
+humanizes,HH Y UW M AH N AY Z IH Z,HH AH M AH N IH Z Z,4,10,9
+pouliot,P UW L IY OW,P OW AH L IH OW T,4,5,7
+janikowski,Y AH N IH K AO F S K IY,JH AE N IH K OW S K IY,4,10,10
+intelligentsia,IH N T EH L AH JH EH N T S IY AH,IH N T L L IH N T S IY AH,4,13,14
+leifheit,L AY F HH AY T,L EH IH F IH T,4,6,8
+megabytes,M EH G AH B AY T S,M G B T Z,4,8,9
+lawsuit,L AO S UW T,L AE W S AH IH T,4,5,7
+somnolence,S AA M N AH L AH N S,S AH M N OW L N,4,9,10
+previewing,P R IY V Y UW IH NG,P R EH V IH IH NG NG,4,8,10
+aesthenopia,AE S TH AH N AO P Y AH,AE S T N OW P IY AH,4,9,11
+microtubules,M AY K R OW T UW B Y UW L Z,M IH K R OW T AH B AH L Z,4,12,12
+specified,S P EH S AH F AY D,S P K IH F IH D,4,8,9
+metropolitans,M EH T R AH P AA L AH T AH N Z,M T R OW P OW L IH T AH N Z,4,13,13
+conveniently,K AH N V IY N Y AH N T L IY,K OW N V N IH N T L IY,4,12,12
+ironside,AY ER N S AY D,IH R OW N S IH D,4,6,8
+razzano,R AA T S AA N OW,R AE Z Z AH N OW,4,7,7
+santistevan,S AA N T IY S T EY V AA N,S AE N T IH S T V AH N,4,11,11
+borkowski,B ER K AO F S K IY,B AO R K OW S K IY,4,8,9
+daquila,D AA K W IY L AH,D AE K AH IH L AH,3,7,7
+nevarach,N AH V AA R AH CH,N EH V AA R AA K,3,7,8
+roofing,R UW F IH NG,R OW OW F IH NG NG,3,5,7
+lesion,L IY ZH AH N,L EH S IH AH N,3,5,6
+cabbages,K AE B IH JH IH Z,K AE B B AE G Z,3,7,8
+gruberova,G R UW B EH R OW V AH,G R B ER OW V AH,3,9,9
+dreamland,D R IY M L AE N D,D R EH AH M L AH N D,3,8,9
+hemimorphite,HH EH M AH M AO R F AY T,HH EH M IH M AO R P IH T,3,10,12
+collura,K AA L UH R AH,K OW L L ER AH,3,6,7
+dioxin,D AY AA K S IH N,D IH OW K IH N,3,7,6
+coweda,K AH W IY D AH,K OW D AH,3,6,6
+cauterized,K AO T ER AY Z D,K AE AH T ER IH Z D,3,7,10
+fossils,F AA S AH L Z,F OW S S IH L Z,3,6,7
+numerous,N UW M ER AH S,N AH M ER OW AH Z,3,6,8
+abysmal,AH B IH Z M AH L,AE B S M AH L,3,7,7
+morawski,M ER AA F S K IY,M AO R AE S K IY,3,7,8
+toughened,T AH F AH N D,T OW AH G N D,3,6,9
+uncomplicated,AH N K AA M P L AH K EY T IH D,AH N K AH M P L IH K EY T D,3,13,13
+culleton,K UW L IH T AA N,K AH L L T AH N,3,7,8
+wambaugh,W AO M B AA,W AE M B AH G,3,5,8
+monzingo,M OW N Z IY NG G OW,M OW N Z IH N NG OW,3,8,8
+wenceslaus,W EH N S AH S L AO S,W EH N S S L AH Z,3,9,10
+schiffner,SH IH F N ER,S K IH F F N ER,3,5,9
+reciprocal,R IH S IH P R AH K AH L,R EH K IH P R OW K AH L,3,10,10
+pillaged,P IH L IH JH D,P IH L L AH G D,3,6,8
+thumbing,TH AH M IH NG,T AH M B IH N NG,3,5,8
+countertop,K AW N T ER T AA P,K OW AH N T ER T OW P,3,8,10
+terrifies,T EH R AH F AY Z,T R R IH F IH Z,3,7,9
+gauged,G EY JH D,G AE AH G D,3,4,6
+peitz,P IY T S,P EH IH T Z,3,4,5
+visitation,V IH Z IH T EY SH AH N,V IH S IH T EY T IH AH N,3,9,10
+bayou,B AY UW,B AE OW AH,3,3,5
+debonair,D EH B AH N EH R,D EH B OW N IH ER,3,7,8
+schoeneck,SH OW N EH K,S K OW N K K,3,5,9
+rogachev,R OW G AH CH AH V,R OW G K V,3,7,8
+langill,L AE NG G AH L,L AE N G IH L L,3,6,7
+crescenzi,K R EH S CH EH N Z IY,K R S K N Z IY,3,9,9
+sponsoring,S P AA N S ER IH NG,S P OW N S R IH N NG,3,8,10
+allenwood,AE L AH N W UH D,AE L L N OW OW D,3,7,9
+kazanjian,K AH Z AE N JH IY AH N,K AE Z AH N JH IH AH N,3,9,9
+onslaught,AO N S L AO T,OW N S L AH G T,3,6,9
+mohtashemi,M OW T AH SH EY M IY,M OW T AE S M IY,3,8,10
+zeitung,Z AY T AH NG,Z EH IH T AH N NG,3,5,7
+castellano,K AA S T EH L AA N OW,K AE S T L L AH N OW,3,9,10
+conducive,K AH N D UW S IH V,K OW N D AH K IH V,3,8,9
+adamec,AH D AA M IH K,AE D AE M K,3,6,6
+reciprocant,R IY S IH P R AH K AH N T,R EH K IH P R OW K AH N T,3,11,11
+tetrahedral,T EH T R AH HH IY D R AH L,T EH T R D R AH L,3,11,11
+unqualified,AH N K W AA L IH F AY D,AH N K AH AH L IH F IH D,3,10,11
+madar,M AE D ER,M AA D AA R,3,4,5
+dudayev,D UW D AY EH V,D AH D EY V,3,6,7
+masoud,M AH S UW D,M AE S OW AH D,3,5,6
+orourke,ER UH R K,AO R OW R K,3,4,7
+beneath,B IH N IY TH,B EH N T,3,5,7
+cleverer,K L EH V AH R ER,K L V ER ER,3,7,8
+rocketed,R AA K AH T IH D,R OW K K T D,3,7,8
+kozuch,K AA Z AH HH,K OW Z UW K,3,5,6
+carbonneau,K AA R B AH N OW,K AA R B OW N AH AH,3,7,10
+kuriyama,K UW R IH Y AA M AH,K R IH IY AH M AH,3,8,8
+sergeants,S AA R JH AH N T S,S ER G AH N T S,3,8,9
+measurably,M EH ZH ER AH B L IY,M S R AH B L IY,3,8,10
+telepicture,T EH L AH P IH K CH ER,T EH L P IH K T R,3,9,11
+rosneft,R AA Z N IH F T,R OW S N F T,3,7,7
+christophersen,K R IH S T AA F ER S AH N,K R IH S T OW P ER S N,3,11,14
+peguero,P EY G EH R OW,P EH G ER OW,3,6,7
+session,S EH SH AH N,S S S IH AH N,3,5,7
+irritates,IH R IH T EY T S,IH R R IH T AH T Z,3,7,9
+jurors,JH UH R ER Z,JH R OW R Z,3,5,6
+shelev,SH EH L IH V,S L V,3,5,6
+spherical,S F EH R IH K AH L,S P ER IH K AH L,3,8,9
+adelpha,AH D EH L F AH,AE D L P AH,3,6,7
+wolfarth,W UH L F AA R TH,W OW L F R T,3,7,8
+expulsion,IH K S P AH L SH AH N,EH K S P AH L S IH AH N,3,9,9
+mechanisms,M EH K AH N IH Z AH M Z,M K AH N IH S M Z,3,10,10
+cliffhanger,K L IH F HH AE NG ER,K L IH F F AH N ER,3,8,11
+nissenbaum,N IH S AH N B AW M,N IH S S N B AH AH M,3,8,10
+appeased,AH P IY Z D,AE P AH S D,3,5,8
+docked,D AA K T,D OW K K D,3,4,6
+restatement,R IY S T EY T M AH N T,R EH S T AH T M N T,3,10,11
+ehrlichman,ER L IH K M AH N,EH HH R L IH K M AH N,3,7,10
+tomasek,T AH M AA S EH K,T OW M AH S K,3,7,7
+grainger,G R EY NG JH ER,G R AE IH N ER,3,6,8
+clough,K L AW,K L OW AH G,3,3,6
+scholtz,SH OW L T S,S K OW L T Z,3,5,7
+charren,CH EH R AH N,K AA R R N,3,5,7
+solemn,S AA L AH M,S OW L M N,3,5,6
+beautify,B Y UW T IH F AY,B EH AH T IH F IY,3,7,8
+alteon,AA L T IY AO N,AE L T AH N,3,6,6
+reinstatement,R IY IH N S T EY T M AH N T,R EH IH N S T AH T M N T,3,12,13
+kedrowski,K IH D R AO F S K IY,K D R OW S K IY,3,9,9
+sidewalk,S AY D W AO K,S IH D W AH L K,3,6,8
+chalice,CH AE L IH S,K AH L IH K,3,5,7
+barreras,B AA R EH R AA Z,B AA R R ER AH Z,3,7,8
+buttressing,B AH T R AH S IH NG,B AH T R S S IH NG NG,2,8,11
+persuades,P ER S W EY D Z,P ER S AH D Z,2,7,9
+gossip,G AA S AH P,G AA S S IY P,2,5,6
+heims,HH AY M Z,HH EH IH M Z,2,4,5
+rhesus,R IY S AH S,R HH S AH Z,2,5,6
+guattery,G W AA T ER IY,G AH EY T ER IY,2,6,8
+sanctimony,S AE NG K T IH M OW N IY,S AE N K T IH M AH N IY,2,10,10
+pantera,P AE N T EH R AH,P AE N T ER AH,2,7,7
+datron,D AE T R AH N,D T R OW N,2,6,6
+implicitly,IH M P L IH S AH T L IY,IH M P L IH K IH T L IY,2,10,10
+serpentine,S ER P AH N T AY N,S ER P N T IH N,2,8,10
+breathes,B R IY DH Z,B R EH T Z,2,5,8
+midrange,M IH D R EY N JH,M IH D R AH N G,2,7,8
+joss,JH AO S,JH OW S Z,2,3,4
+halvorson,HH AE L V ER S AH N,HH AE L V AO R S AH N,2,8,9
+speeded,S P IY D IH D,S P D D,2,6,7
+gawne,G AO N,G AE W N,2,3,5
+kniffen,N IH F AH N,K N IH F F N,2,5,7
+merkich,M ER K IH CH,M R K IH K,2,5,7
+stoop,S T UW P,S T OW OW P,2,4,5
+brighten,B R AY T AH N,B R IH T N,2,6,8
+oiler,OY L ER,OW IH L ER,2,3,5
+sharking,SH AA R K IH NG,S AA R K IH IH NG,2,6,8
+bighorn,B IH G HH AO R N,B IH G R N,2,7,7
+deriso,D IH R IY S OW,D EH R IH S OW,2,6,6
+humi,HH Y UW M IY,HH AH M IY,2,5,4
+festooned,F EH S T UW N D,F EH S T OW AH N D,2,7,9
+raap,R AA P,R AE AE P,2,3,4
+joliet,JH OW L IY EH T,JH OW L IH T,2,6,6
+infirm,IH N F ER M,IH N F IH R M,2,5,6
+interconnected,IH N T ER K AH N EH K T IH D,IH N T ER K AH N N K T D,2,12,14
+shrink,SH R IH NG K,S R IH N K,2,5,6
+mayberry,M EY B EH R IY,M AE B ER R IY,2,6,8
+schooner,S K UW N ER,S K OW AH N ER,2,5,8
+castrates,K AE S T R EY T S,K AE S T R AE T Z,2,8,9
+penthea,P EH N TH IY AH,P EH N T AH,2,6,7
+airy,EH R IY,AA IH R IY,2,3,4
+mounsey,M AW N S IY,M OW AH N S IY,2,5,7
+ravine,R AH V IY N,R AE V IH N,2,5,6
+ogden,AA G D AH N,OW G D N,2,5,5
+galiena,G AA L IY N AH,G AE L IH N AH,2,6,7
+congealed,K AH N JH IY L D,K AH N G AH L D,2,7,9
+swoops,S W UW P S,S W OW OW P S,2,5,6
+reeboks,R IY B AA K S,R EH B OW K S,2,6,7
+markkas,M AA R K AH S,M AA R K K AH Z,2,6,7
+wollman,W AA L M AH N,W OW L L M AH N,2,6,7
+verbrugge,V ER B R AH G,V R B R AH G G,2,6,9
+unbiased,AH N B AY AH S T,AH N B IH AH S D,2,7,8
+reuber,R OY B ER,R EH UW B ER,2,4,6
+mcclelland,M AH K L EH L AH N D,M K K L L L AH N D,2,9,10
+duitsman,D UW T S M AH N,D AH IH T S M AH N,2,7,8
+tortures,T AO R CH ER Z,T AO R T R Z,2,6,8
+affidavits,AE F IH D EY V IH T S,AE F F IH D AH V IH T S,2,9,10
+smashing,S M AE SH IH NG,S M AE S IH NG NG,2,6,8
+blauser,B L AW S ER,B L AE AH S ER,2,5,7
+claybaugh,K L EY B AO,K L EY B AH G,2,5,9
+liquidate,L IH K W IH D EY T,L IH K AH IH D AH T,2,8,9
+basam,B AH S AA M,B AE S AH M,2,5,5
+fewer,F Y UW ER,F EH W ER,2,4,5
+kiesel,K IY S AH L,K IH S L,2,5,6
+mavs,M AA V Z,M AE V S,2,4,4
+seppala,S EH P AA L AH,S P AH L AH,2,6,7
+hogg,HH AA G,HH OW G G,2,3,4
+muldoon,M AH L D UW N,M AH L D OW AH N,2,6,7
+yaple,Y EY P AH L,Y AE P L,2,5,5
+nute,N Y UW T,N AH T,2,4,4
+rosary,R OW Z ER IY,R OW S R IY,2,5,6
+fuckin,F AH K IH N,F UW K K IH N,2,5,6
+stimulating,S T IH M Y AH L EY T IH NG,S T IH M AH L EY T IH IH NG,2,11,11
+eels,IY L Z,EH EH L Z,2,3,4
+pleasanton,P L EH Z AH N T AH N,P L AH S AH N T AH N,2,9,10
+adopt,AH D AA P T,AE D OW P T,2,5,5
+however,HH AW EH V ER,HH OW W V ER,2,5,7
+catchup,K AE CH AH P,K AE T K AH P,2,5,7
+pretending,P R IY T EH N D IH NG,P R EH T EH N D IH NG NG,2,9,10
+lescaze,L AH S K EY Z,L EH S K AE Z,2,6,7
+zampedri,Z AA M P EH D R IY,Z AE M P D R IY,2,8,8
+havard,HH AE V ER D,HH AE V AA R D,2,5,6
+sandhill,S AE N D HH IH L,S AE N D IH L L,2,7,8
+mccleave,M AH K L IY V,M K K L AH V,2,6,8
+griffis,G R IH F IH S,G R IH F F IH Z,2,6,7
+westbrook,W EH S T B R UH K,W EH S T B R OW OW K,2,8,9
+matlock,M AE T L AA K,M AE T L OW K K,2,6,7
+althoff,AE L T HH AO F,AE L T OW F F,2,6,7
+defensive,D IH F EH N S IH V,D EH F N S IH V,2,8,9
+herself,HH ER S EH L F,HH R S L F,2,6,7
+embody,IH M B AA D IY,EH M B OW D IY,2,6,6
+newberg,N UW B ER G,N EH W B ER G,2,5,7
+osterhout,AA S T ER HH AW T,AA S T ER OW AH T,2,7,9
+equifax,EH K W IH F AE K S,EH K AH IH F AH K S,2,8,7
+atone,AH T OW N,AE T AH N,2,4,5
+zerilli,Z ER IY L IY,Z ER IH L L IY,2,5,7
+louche,L UW SH,L OW UW K,2,3,6
+stacy,S T EY S IY,S T AE K IY,2,5,5
+lowenthal,L OW IH N TH AH L,L OW N T AH L,2,7,9
+koelsch,K OW L SH,K OW L S K,2,4,7
+unkindest,AH N K AY N D IH S T,AH N K IH N D S T,2,9,9
+huseby,HH AH S IH B IY,HH UW S B IY,2,6,6
+farmyard,F AA R M Y AA R D,F AA R M R D,2,8,8
+inertial,IH N ER SH AH L,IH N ER T IH AH L,2,6,8
+sacked,S AE K T,S AE K K D,2,4,6
+winborne,W IH N B ER N,W IH N B AO R N,2,6,8
+successors,S AH K S EH S ER Z,S AH K K S S ER Z,2,8,10
+zimbabwe,Z IH M B AA B W EY,Z IH M B B W,2,8,8
+valenzano,V AE L EH N Z AA N OW,V AE L N Z AH N OW,2,9,9
+compared,K AH M P EH R D,K OW M P AA R D,2,7,8
+anonymity,AE N AH N IH M IH T IY,AE N OW N M IH T IY,2,9,9
+laughler,L AE F L ER,L AE AH G L ER,2,5,8
+mpeg,EH M P EH G,M P G,2,5,4
+sears,S IH R Z,S ER Z,2,4,5
+munford,M AH N F ER D,M AH N F AO R D,2,6,7
+tinnell,T IH N AH L,T IH N N L L,2,5,7
+quinn,K W IH N,K AH IH N N,2,4,5
+unforeseeable,AH N F AO R S IY AH B AH L,AH N F AO R S AH B L,2,11,13
+sadowsky,S AH D AW S K IY,S AE D OW S K IY,2,7,8
+yorktown,Y AO R K T AW N,AO R K T OW N,2,7,8
+dierking,D AY ER K IH NG,D IH ER K IH NG NG,2,6,8
+digangi,D IH G AE N JH IY,D IH G AH N NG IY,2,7,7
+yother,Y AH DH ER,Y AO T ER,2,4,6
+woody,W UH D IY,W OW OW D IY,2,4,5
+ruminate,R UW M IH N EY T,R AH M IH N AH T,2,7,8
+beadles,B IY D AH L Z,B EH D L Z,2,6,7
+gamez,G AA M EH Z,G AE M Z,2,5,5
+shell,SH EH L,S L L,2,3,5
+hylton,HH IH L T AH N,HH AY L T OW N,2,6,6
+boxley,B AA K S L IY,B OW K L IY,2,6,6
+paychex,P EY CH EH K S,P EY K K S,2,6,7
+holderbaum,HH OW L D ER B AW M,HH OW L D ER B AH AH M,2,8,10
+brys,B R IH S,B R IY Z,2,4,4
+pinkish,P IH NG K IH SH,P IH N K IH S,2,6,7
+rainbolt,R EY N B OW L T,R AE IH N B OW L T,2,7,8
+collazo,K OW L AA Z OW,K OW L L AH Z OW,2,6,7
+jaunt,JH AO N T,JH AE AH N T,2,4,5
+anatomic,AE N AH T AA M IH K,AE N AE T OW M IH K,2,8,8
+mess,M EH S,M S Z,2,3,4
+checks,CH EH K S,K K K S,2,4,6
+unwrapped,AH N R AE P T,AH N R AA P D,2,6,9
+impossibly,IH M P AA S AH B L IY,IH M P AA S S IH B L IY,2,9,10
+steinke,S T AY NG K,S T IH N K,2,5,7
+treadaway,T R EH D AH W EY,T R EH D AH EY IY,2,7,9
+spellacy,S P EH L AH S IY,S P L L AH K IY,2,7,8
+vadehra,V AH D EY R AH,V AE D R AH,2,6,7
+amacker,AE M AH K ER,AE M AA K K ER,2,5,7
+oakdale,OW K D EY L,OW EY K D AH L,2,5,7
+roughly,R AH F L IY,R OW AH G L IY,2,5,7
+hawley,HH AO L IY,HH AE W L IY,2,4,6
+surrey,S ER IY,S R R IY,2,3,6
+shorting,SH AO R T IH NG,S AO R T IH IH NG,2,6,8
+pohle,P OW HH AH L,P OW L,2,5,5
+tintype,T IH N T AY P,T IH N T IY P,1,6,7
+elkington,EH L K IH NG T AH N,EH L K IH N T AH N,1,8,9
+anstiss,AE N S T IH S,AE N S T IH S Z,1,6,7
+demonstrable,D EH M AH N S T R AH B AH L,D EH M AH N S T R AH B L,1,12,12
+franks,F R AE NG K S,F R AE N K S,1,6,6
+gass,G AE S,G AE S S,1,3,4
+cued,K Y UW D,K UW D,1,4,4
+spinello,S P IH N EH L OW,S P IH N L L OW,1,7,8
+breathy,B R EH TH IY,B R EH T IY,1,5,7
+sunni,S UW N IY,S AH N IY,1,4,5
+dickmann,D IH K M AH N,D IH K K M AH N,1,6,8
+mormons,M AO R M AH N Z,M AO R M OW N Z,1,7,7
+krych,K R IH CH,K R IH K,1,4,5
+intifada,IH N T IH F AA D AH,IH N T IH F AH D AH,1,8,8
+muff,M AH F,M AH F F,1,3,4
+sundstrom,S AH N D S T R AH M,S AH N D S T R OW M,1,9,9
+varnish,V AA R N IH SH,V AA R N IH S,1,6,7
+tentacles,T EH N T AH K AH L Z,T EH N T AH K L Z,1,9,9
+wurtman,W ER T M AH N,W R T M AH N,1,6,7
+vicario,V IY K AA R IY OW,V IH K AA R IY OW,1,7,7
+zip,Z IH P,Z IY P,1,3,3
+zinke,Z IH NG K,Z IH N K,1,4,5
+ocaw,OW K AO,OW K AE,1,3,4
+olefin,OW L AH F IH N,OW L F IH N,1,6,6
+backdate,B AE K D EY T,B AE K K D EY T,1,6,8
+kilcrease,K IH L K R IY S,K IH L K R AH S,1,7,9
+westech,W EH S T EH K,W EH S T K,1,6,7
+fetid,F EH T AH D,F EH T IH D,1,5,5
+torello,T AO R EH L OW,T AO R L L OW,1,6,7
+greff,G R EH F,G R F F,1,4,5
+kato,K EY T OW,K AA T OW,1,4,4
+chronis,K R OW N IH S,K R OW N IH Z,1,6,7
+oxbow,AA K S B OW,AA K B OW,1,5,5
+poet,P OW AH T,P OW T,1,4,4
+nolden,N OW L D AH N,N OW L D N,1,6,6
+wittily,W IH T AH L IY,W IH T IH L IY,1,6,7
+differs,D IH F ER Z,D IH F F ER Z,1,5,7
+wendt,W EH N T,W EH N D T,1,4,5
+listens,L IH S AH N Z,L IH S T N Z,1,6,7
+pilarski,P IH L AA R S K IY,P IH L R S K IY,1,8,8
+kretzer,K R EH T Z ER,K R T Z ER,1,6,7
+layover,L EY OW V ER,L AE OW V ER,1,5,7
+beaks,B IY K S,B EH K S,1,4,5
+lovelan,L AH V L AH N,L OW V L AH N,1,6,7
+abu,AE B UW,AE B AH,1,3,3
+klecker,K L EH K ER,K L K K ER,1,5,7
+heuer,HH Y UW ER,HH EH UW ER,1,4,5
+micki,M IH K IY,M IH K K IY,1,4,5
+eldorado,EH L D ER AA D OW,EH L D R AA D OW,1,7,8
+tramel,T R AE M AH L,T R AE M L,1,6,6
+cardwell,K AA R D W EH L,K AA R D W L L,1,7,8
+amsler,AE M Z L ER,AE M S L ER,1,5,6
+ale,EY L,AE L,1,2,3
+kuntz,K AH N T S,K AH N T Z,1,5,5
+decordova,D IY K AO R D OW V AH,D EH K AO R D OW V AH,1,9,9
+novinger,N OW V IH NG ER,N OW V IH N ER,1,6,8
+wisley,W IH Z L IY,W IH S L IY,1,5,6
+feucht,F OY K T,F UW K T,1,4,6
+lefty,L EH F T IY,L F T IY,1,5,5
+imreg,IH M R EH G,IH M R G,1,5,5
+malara,M AA L AA R AH,M AE L AA R AH,1,6,6
+blustering,B L AH S T ER IH NG,B L AH S T ER IH NG NG,1,8,10
+coltie,K OW L T IY,K OW L T IH,1,5,6
+caper,K EY P ER,K AE P ER,1,4,5
+seaport,S IY P AO R T,S P AO R T,1,6,7
+wiltz,W IH L T S,W IH L T Z,1,5,5
+wittenberg,W IH T AH N B ER G,W IH T N B ER G,1,8,10
+keenan,K IY N AH N,K EH N AH N,1,5,6
+rayed,R EY D,R AE D,1,3,5
+argyle,AA R G AY L,AA R G L,1,5,6
+borton,B AO R T AH N,B AO R T OW N,1,6,6
+intermedic,IH N T ER M EH D IH K,IH N T ER M D IH K,1,9,10
+pills,P IH L Z,P IH L L Z,1,4,5
+chert,CH ER T,K ER T,1,3,5
+gonet,G OW N IH T,G OW N T,1,5,5
+parsing,P AA R S IH NG,P AA R S IH IH NG,1,6,7
+spank,S P AE NG K,S P AE N K,1,5,5
+frayer,F R EY ER,F R AE ER,1,4,6
+intertect,IH N T ER T EH K T,IH N T ER T K T,1,8,9
+slots,S L AA T S,S L OW T S,1,5,5
+castles,K AE S AH L Z,K AE S T L Z,1,6,7
+wintle,W IH N T AH L,W IH N T L,1,6,6
+reny,R IY N IY,R EH N IY,1,4,4
+siders,S AY D ER Z,S IH D ER Z,1,5,6
+lodestar,L OW D S T AA R,L OW D S T R,1,7,8
+put,P UH T,P AH T,1,3,3
+loaves,L OW V Z,L OW EY V Z,1,4,6
+canonize,K AE N AH N AY Z,K AE N AH N IH Z,1,7,8
+peedin,P IY D IH N,P EH D IH N,1,5,6
+slasher,S L AE SH ER,S L AE S ER,1,5,7
+bancario,B AE N K EH R IY OW,B AE N K AA R IY OW,1,8,8
+riskier,R IH S K IY ER,R IH S K IH ER,1,6,7
+oberst,OW B ER S T,AO B ER S T,1,5,6
+framed,F R EY M D,F R AE M D,1,5,6
+angry,AE NG G R IY,AE N G R IY,1,5,5
+elron,EH L R AH N,EH L R OW N,1,5,5
+oxidants,AA K S IH D AH N T S,AA K IH D AH N T S,1,9,8
+barbian,B AA R B IY AH N,B AA R B IH AH N,1,7,7
+bynoe,B IH N OW,B N OW,1,4,5
+windom,W IH N D AH M,W IH N D OW M,1,6,6
+dickered,D IH K ER D,D IH K K ER D,1,5,8
+linstrom,L IH N S T R AH M,L IH N S T R OW M,1,8,8
+viets,V IY T S,V IH T S,1,4,5
+bulgaria,B AH L G EH R IY AH,B AH L G R IY AH,1,8,8
+isgro,IY S G R OW,IH S G R OW,1,5,5
+smeared,S M IH R D,S M R D,1,5,7
+ducker,D AH K ER,D AH K K ER,1,4,6
+kellum,K EH L AH M,K L L AH M,1,5,6
+emhart,EH M HH AA R T,EH M AA R T,1,6,6
+funke,F AH NG K,F AH N K,1,4,5
+adlon,AE D L AA N,AE D L AH N,1,5,5
+sung,S AH NG,S AH N NG,1,3,4
+klema,K L EH M AH,K L M AH,1,5,5
+petracca,P EH T R AA K AH,P EH T R AA K K AH,1,7,8
+modelo,M OW D EH L OW,M OW D L OW,1,6,6
+helen,HH EH L AH N,HH EH L N,1,5,5
+rathbone,R AE TH B OW N,R AE T B OW N,1,6,8
+lovitz,L OW V IH T S,L OW V IH T Z,1,6,6
+filet,F IH L EY,F IH L T,1,4,5
+farther,F AA R DH ER,F AA R T ER,1,5,7
+hupe,HH Y UW P,HH UW P,1,4,4
+millett,M IH L IH T,M IH L L T,1,5,7
+slush,S L AH SH,S L AH S,1,4,5
+babinski,B AH B IH N S K IY,B AE B IH N S K IY,1,8,8
+nichol,N IH K AO L,N IH K OW L,1,5,6
+hamlett,HH AE M L IH T,HH AE M L T,1,6,7
+demick,D EH M IH K,D EH M IH K K,1,5,6
+steely,S T IY L IY,S T L IY,1,5,6
+fiddle,F IH D AH L,F IH D D L,1,5,6
+hayles,HH EY L Z,HH AE L Z,1,4,6
+mildred,M IH L D R IH D,M IH L D R D,1,7,7
+estes,EH S T IY Z,EH S T Z,1,5,5
+flings,F L IH NG Z,F L IH IH NG Z,1,5,6
+nufer,N UW F ER,N AH F ER,1,4,5
+diebold,D AY B OW L D,D IH B OW L D,1,6,7
+tessler,T EH S L ER,T EH S S L ER,1,5,7
+pho,F OW,P OW,1,2,3
+ganem,G AE N IH M,G AE N M,1,5,5
+diffee,D IH F IY,D IH F F,1,4,6
+porretta,P AO R EH T AH,P AO R R T AH,1,6,8
+pattiz,P AE T IH Z,P EY T IH Z,1,5,6
+branagh,B R AE N AH G,B R AE N G,1,6,7
+synder,S IH N D ER,S N D ER,1,5,6
+bachner,B AA K N ER,B AE K N ER,1,5,7
+foyle,F OY L,F OW L,1,3,5
+bankers,B AE NG K ER Z,B AE N K ER Z,1,6,7
+nimtz,N IH M T S,N IH M T Z,1,5,5
+snickered,S N IH K ER D,S N IH K K ER D,1,6,9
+corbell,K AO R B EH L,K AO R B L L,1,6,7
+symes,S AY M Z,S IY M Z,1,4,5
+halsted,HH AE L S T IH D,HH AE L S T D,1,7,7
+dvorak,D V AO R AH K,D V AO R EY K,1,6,6
+libertine,L IH B ER T IY N,L IH B ER T IH N,1,7,9
+kimmich,K IH M IH CH,K IH M IH K,1,5,7
+lazenby,L AE Z IH N B IY,L AE Z N B IY,1,7,7
+chimp,CH IH M P,K IH M P,1,4,5
+kapp,K AE P,K AA P,1,3,4
+snack,S N AE K,S N K K,1,4,5
+beckner,B EH K N ER,B EH K K N ER,1,5,7
+kwon,K W AA N,K W OW N,1,4,4
+sandoz,S AE N D OW Z,S AE N D OW Z,0,6,6
+penns,P EH N Z,P EH N Z,0,4,5
+traficants,T R AE F IH K AH N T S,T R AE F IH K AH N T S,0,10,10
+brendon,B R EH N D AH N,B R EH N D AH N,0,7,7
+normandy,N AO R M AH N D IY,N AO R M AH N D IY,0,8,8
+remme,R EH M,R EH M,0,3,5
+welke,W EH L K,W EH L K,0,4,5
+paver,P EY V ER,P EY V ER,0,4,5
+dammer,D AE M ER,D AE M ER,0,4,6
+alberta,AE L B ER T AH,AE L B ER T AH,0,6,7
+coto,K OW T OW,K OW T OW,0,4,4
+lustful,L AH S T F AH L,L AH S T F AH L,0,7,7
+atman,AE T M AH N,AE T M AH N,0,5,5
+gunby,G AH N B IY,G AH N B IY,0,5,5
+cordts,K AO R D T S,K AO R D T S,0,6,6
+harston,HH AA R S T AH N,HH AA R S T AH N,0,7,7
+tipp,T IH P,T IH P,0,3,4
+wag,W AE G,W AE G,0,3,3
+cotto,K OW T OW,K OW T OW,0,4,5
+sturn,S T ER N,S T ER N,0,4,5
+glanton,G L AE N T AH N,G L AE N T AH N,0,7,7
+zornes,Z AO R N Z,Z AO R N Z,0,5,6
+hestand,HH EH S T AH N D,HH EH S T AH N D,0,7,7
+petrocorp,P EH T R OW K AO R P,P EH T R OW K AO R P,0,9,9
+toste,T OW S T,T OW S T,0,4,5
+nanni,N AE N IY,N AE N IY,0,4,5
+oblate,AA B L EY T,AA B L EY T,0,5,6
+groebner,G R OW B N ER,G R OW B N ER,0,6,8
+orman,AO R M AH N,AO R M AH N,0,5,5
+gaskin,G AE S K IH N,G AE S K IH N,0,6,6
+tanzi,T AE N Z IY,T AE N Z IY,0,5,5
+emma,EH M AH,EH M AH,0,3,4
+eternit,EH T ER N IH T,EH T ER N IH T,0,6,7
+felter,F EH L T ER,F EH L T ER,0,5,6
+bitter,B IH T ER,B IH T ER,0,4,6
+mindlin,M IH N D L IH N,M IH N D L IH N,0,7,7
+dilger,D IH L G ER,D IH L G ER,0,5,6
+agnico,AE G N IH K OW,AE G N IH K OW,0,6,6
+party,P AA R T IY,P AA R T IY,0,5,5
+rumley,R AH M L IY,R AH M L IY,0,5,6
+elderman,EH L D ER M AH N,EH L D ER M AH N,0,7,8
+richts,R IH K T S,R IH K T S,0,5,6
+granum,G R AE N AH M,G R AE N AH M,0,6,6
+overgrown,OW V ER G R OW N,OW V ER G R OW N,0,7,9
+mannered,M AE N ER D,M AE N ER D,0,5,8
+ferger,F ER G ER,F ER G ER,0,4,6
+hartin,HH AA R T IH N,HH AA R T IH N,0,6,6
+slit,S L IH T,S L IH T,0,4,4
+bozo,B OW Z OW,B OW Z OW,0,4,4
+betters,B EH T ER Z,B EH T ER Z,0,5,7
+ruppe,R AH P,R AH P,0,3,5
+ruts,R AH T S,R AH T S,0,4,4
+masco,M AE S K OW,M AE S K OW,0,5,5
+forney,F AO R N IY,F AO R N IY,0,5,6
+alberson,AE L B ER S AH N,AE L B ER S AH N,0,7,8
+rower,R OW ER,R OW ER,0,3,5
+hulsman,HH AH L S M AH N,HH AH L S M AH N,0,7,7

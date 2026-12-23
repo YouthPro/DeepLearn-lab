@@ -1,0 +1,169 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SpeechLab · 验证榜</title><style>
+*{box-sizing:border-box}body{background:#f1f5f5;color:#193144;margin:0;font-family:Inter,"Microsoft YaHei",system-ui,sans-serif;font-size:14px}
+main{max-width:1440px;margin:auto;padding:30px 4% 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:26px 34px;background:#142f43;color:white;border-radius:16px}
+header b{font-size:12px;letter-spacing:2px;color:#7bd9c0}h1{font-size:28px;margin:7px 0}header p{font-size:13px;color:#dbebef;margin:4px 0}
+section{margin:22px 0;background:white;border-radius:14px;padding:22px;box-shadow:0 1px 3px #0a30400a}
+h2{font-size:19px;margin:3px 0 10px}h3{font-size:15px;margin-top:24px}p{line-height:1.7;color:#486574}a{color:#00776b;text-underline-offset:4px}
+.wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+th,td{padding:11px 9px;border-bottom:1px solid #e4eeee}th{font-size:12px;background:#f2f7f8;color:#476072}th:first-child,td:first-child{text-align:left}
+tr:hover{background:#f5faf9}.best{font-weight:700;color:#006958;background:#ebf8f4}.tag{border-radius:5px;padding:4px 7px;margin-right:8px;background:#ddf4ed;color:#047363;font-size:12px}small{color:#62808c}
+details{margin-top:12px}summary{cursor:pointer;padding:9px 0;color:#006a62}b.em{color:#006b63}a+a{margin-left:14px}
+</style><main><header><div><b>SPEECHLAB &nbsp; / &nbsp; CMUdict</b><h1>英文发音预测 · 验证榜</h1><p>先比较音素错误率，再检查长词、延迟与资源成本。</p></div><div>PER ↓　整词正确率 ↑　P95 ↓<p>测试集成绩独立封存</p></div></header>
+<section><h2>CUP ・x86_64 CPU</h2><p>Linux · PyTorch 2.8.0+cpu · CPU 线程 2 · 32,768 训练 / 2,048 验证 · 10 轮 · FP32 · cmu39-v1</p>
+<h3>复赛 · 固定种子 7 / 17 / 27</h3><div class=wrap><table><tr><th>模型与设置</th><th>平均 PER ± 样本标准差（%）</th><th>平均整词正确率</th><th>P95 中位数 ms</th><th>平均训练秒</th></tr>
+<tr><td>gru <small> 64 / 0.003 / ref</small></td><td class="best">12.65 ± 0.22</td><td>50.00%</td><td>0.358</td><td>20.3</td></tr>
+<tr><td>lstm <small> 64 / 0.003 / ref</small></td><td class="">12.74 ± 0.25</td><td>50.07%</td><td>0.344</td><td>20.7</td></tr>
+<tr><td>cnn <small> 64 / 0.003 / ref</small></td><td class="">12.74 ± 0.16</td><td>50.03%</td><td>0.117</td><td>11.2</td></tr>
+<tr><td>rnn <small> 64 / 0.003 / ref</small></td><td class="">13.74 ± 0.13</td><td>46.91%</td><td>0.261</td><td>14.0</td></tr>
+</table></div><p>同一配置与种子保留最近一次。同一模型若有多行，检查宽度、学习率、启用模块和代码版本。三次波动仅用于描述稳定性。</p>
+<h3>单次提交 · 按验证 PER 从低到高</h3><div class=wrap><table><tr><th>模型 / 种子</th><th>PER %</th><th>整词 %</th><th>长词 PER %</th><th>训练 s</th><th>P50 ms</th><th>P95 ms</th><th>词/秒</th><th>显存 MiB</th><th>参数量</th><th>最佳轮</th></tr>
+<tr><td><span class="tag">前沿</span><a href="#run-cup-gru-17-20261218-163831-4ec0a4">01　gru / 17</a></td>
+        <td class=best>12.40</td><td>50.49</td><td>13.57</td>
+        <td>20.99</td><td>0.281</td><td>0.358</td>
+        <td>62,775</td><td>—</td><td>25,744</td><td>10</td></tr>
+<tr><td><span class="tag">前沿</span><a href="#run-cup-lstm-27-20261218-163909-1901ce">02　lstm / 27</a></td>
+        <td class=best>12.45</td><td>50.63</td><td>13.30</td>
+        <td>22.09</td><td>0.201</td><td>0.344</td>
+        <td>63,865</td><td>—</td><td>32,016</td><td>10</td></tr>
+<tr><td><span class="tag">前沿</span><a href="#run-cup-cnn-7-20261218-164107-28f833">03　cnn / 7</a></td>
+        <td class=best>12.63</td><td>50.34</td><td>12.27</td>
+        <td>12.75</td><td>0.055</td><td>0.102</td>
+        <td>108,027</td><td>—</td><td>31,632</td><td>10</td></tr>
+<tr><td><a href="#run-cup-cnn-17-20261218-164121-09d410">04　cnn / 17</a></td>
+        <td class=best>12.67</td><td>50.20</td><td>13.14</td>
+        <td>10.58</td><td>0.073</td><td>0.120</td>
+        <td>126,056</td><td>—</td><td>31,632</td><td>10</td></tr>
+<tr><td><a href="#run-cup-gru-7-20261218-163735-228a9d">05　gru / 7</a></td>
+        <td class=best>12.72</td><td>50.34</td><td>13.46</td>
+        <td>20.94</td><td>0.281</td><td>0.366</td>
+        <td>67,246</td><td>—</td><td>25,744</td><td>10</td></tr>
+<tr><td><a href="#run-cup-gru-27-20261218-163932-04d2c9">06　gru / 27</a></td>
+        <td class=best>12.82</td><td>49.17</td><td>14.42</td>
+        <td>19.11</td><td>0.279</td><td>0.357</td>
+        <td>66,850</td><td>—</td><td>25,744</td><td>10</td></tr>
+<tr><td><a href="#run-cup-lstm-17-20261218-163811-3fdb3a">07　lstm / 17</a></td>
+        <td class=best>12.82</td><td>49.66</td><td>13.91</td>
+        <td>19.11</td><td>0.203</td><td>0.312</td>
+        <td>73,340</td><td>—</td><td>32,016</td><td>10</td></tr>
+<tr><td><a href="#run-cup-cnn-27-20261218-164133-7c0df3">08　cnn / 27</a></td>
+        <td class=best>12.93</td><td>49.56</td><td>13.44</td>
+        <td>10.12</td><td>0.090</td><td>0.117</td>
+        <td>100,159</td><td>—</td><td>31,632</td><td>8</td></tr>
+<tr><td><a href="#run-cup-lstm-7-20261218-163713-ed613b">09　lstm / 7</a></td>
+        <td class=best>12.93</td><td>49.90</td><td>14.58</td>
+        <td>21.00</td><td>0.220</td><td>0.465</td>
+        <td>71,087</td><td>—</td><td>32,016</td><td>10</td></tr>
+<tr><td><a href="#run-cup-rnn-27-20261218-163853-f18d4c">10　rnn / 27</a></td>
+        <td class=best>13.61</td><td>47.66</td><td>14.99</td>
+        <td>14.66</td><td>0.165</td><td>0.214</td>
+        <td>105,955</td><td>—</td><td>13,200</td><td>10</td></tr>
+<tr><td><a href="#run-cup-rnn-7-20261218-163657-7d643f">11　rnn / 7</a></td>
+        <td class=best>13.74</td><td>46.63</td><td>15.21</td>
+        <td>14.15</td><td>0.128</td><td>0.261</td>
+        <td>90,374</td><td>—</td><td>13,200</td><td>9</td></tr>
+<tr><td><a href="#run-cup-rnn-17-20261218-163757-1c4543">12　rnn / 17</a></td>
+        <td class=best>13.88</td><td>46.44</td><td>15.28</td>
+        <td>13.12</td><td>0.129</td><td>0.328</td>
+        <td>128,689</td><td>—</td><td>13,200</td><td>10</td></tr>
+</table></div><p>前沿表示同组没有其他提交同时在 PER 和 P95 上不差且至少一项更好。长词为 9–14 个字母。CPU 显存记为空。单次提交仅作诊断。</p><h3>查看每次实验</h3><div id="run-cup-gru-17-20261218-163831-4ec0a4"><p><b>01　gru · 17</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-gru-17-20261218-163831-4ec0a4</small>　
+        <a href="cup-gru-17-20261218-163831-4ec0a4/epochs.csv">训练曲线数据</a><a href="cup-gru-17-20261218-163831-4ec0a4/dev_errors.csv">逐词错例</a><a href="cup-gru-17-20261218-163831-4ec0a4/submission.csv">提交文件</a><a href="cup-gru-17-20261218-163831-4ec0a4/config.json">配置</a></p></div><div id="run-cup-lstm-27-20261218-163909-1901ce"><p><b>02　lstm · 27</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-lstm-27-20261218-163909-1901ce</small>　
+        <a href="cup-lstm-27-20261218-163909-1901ce/epochs.csv">训练曲线数据</a><a href="cup-lstm-27-20261218-163909-1901ce/dev_errors.csv">逐词错例</a><a href="cup-lstm-27-20261218-163909-1901ce/submission.csv">提交文件</a><a href="cup-lstm-27-20261218-163909-1901ce/config.json">配置</a></p></div><div id="run-cup-cnn-7-20261218-164107-28f833"><p><b>03　cnn · 7</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-cnn-7-20261218-164107-28f833</small>　
+        <a href="cup-cnn-7-20261218-164107-28f833/epochs.csv">训练曲线数据</a><a href="cup-cnn-7-20261218-164107-28f833/dev_errors.csv">逐词错例</a><a href="cup-cnn-7-20261218-164107-28f833/submission.csv">提交文件</a><a href="cup-cnn-7-20261218-164107-28f833/config.json">配置</a></p></div><div id="run-cup-cnn-17-20261218-164121-09d410"><p><b>04　cnn · 17</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-cnn-17-20261218-164121-09d410</small>　
+        <a href="cup-cnn-17-20261218-164121-09d410/epochs.csv">训练曲线数据</a><a href="cup-cnn-17-20261218-164121-09d410/dev_errors.csv">逐词错例</a><a href="cup-cnn-17-20261218-164121-09d410/submission.csv">提交文件</a><a href="cup-cnn-17-20261218-164121-09d410/config.json">配置</a></p></div><div id="run-cup-gru-7-20261218-163735-228a9d"><p><b>05　gru · 7</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-gru-7-20261218-163735-228a9d</small>　
+        <a href="cup-gru-7-20261218-163735-228a9d/epochs.csv">训练曲线数据</a><a href="cup-gru-7-20261218-163735-228a9d/dev_errors.csv">逐词错例</a><a href="cup-gru-7-20261218-163735-228a9d/submission.csv">提交文件</a><a href="cup-gru-7-20261218-163735-228a9d/config.json">配置</a></p></div><div id="run-cup-gru-27-20261218-163932-04d2c9"><p><b>06　gru · 27</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-gru-27-20261218-163932-04d2c9</small>　
+        <a href="cup-gru-27-20261218-163932-04d2c9/epochs.csv">训练曲线数据</a><a href="cup-gru-27-20261218-163932-04d2c9/dev_errors.csv">逐词错例</a><a href="cup-gru-27-20261218-163932-04d2c9/submission.csv">提交文件</a><a href="cup-gru-27-20261218-163932-04d2c9/config.json">配置</a></p></div><div id="run-cup-lstm-17-20261218-163811-3fdb3a"><p><b>07　lstm · 17</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-lstm-17-20261218-163811-3fdb3a</small>　
+        <a href="cup-lstm-17-20261218-163811-3fdb3a/epochs.csv">训练曲线数据</a><a href="cup-lstm-17-20261218-163811-3fdb3a/dev_errors.csv">逐词错例</a><a href="cup-lstm-17-20261218-163811-3fdb3a/submission.csv">提交文件</a><a href="cup-lstm-17-20261218-163811-3fdb3a/config.json">配置</a></p></div><div id="run-cup-cnn-27-20261218-164133-7c0df3"><p><b>08　cnn · 27</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-cnn-27-20261218-164133-7c0df3</small>　
+        <a href="cup-cnn-27-20261218-164133-7c0df3/epochs.csv">训练曲线数据</a><a href="cup-cnn-27-20261218-164133-7c0df3/dev_errors.csv">逐词错例</a><a href="cup-cnn-27-20261218-164133-7c0df3/submission.csv">提交文件</a><a href="cup-cnn-27-20261218-164133-7c0df3/config.json">配置</a></p></div><div id="run-cup-lstm-7-20261218-163713-ed613b"><p><b>09　lstm · 7</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-lstm-7-20261218-163713-ed613b</small>　
+        <a href="cup-lstm-7-20261218-163713-ed613b/epochs.csv">训练曲线数据</a><a href="cup-lstm-7-20261218-163713-ed613b/dev_errors.csv">逐词错例</a><a href="cup-lstm-7-20261218-163713-ed613b/submission.csv">提交文件</a><a href="cup-lstm-7-20261218-163713-ed613b/config.json">配置</a></p></div><div id="run-cup-rnn-27-20261218-163853-f18d4c"><p><b>10　rnn · 27</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-rnn-27-20261218-163853-f18d4c</small>　
+        <a href="cup-rnn-27-20261218-163853-f18d4c/epochs.csv">训练曲线数据</a><a href="cup-rnn-27-20261218-163853-f18d4c/dev_errors.csv">逐词错例</a><a href="cup-rnn-27-20261218-163853-f18d4c/submission.csv">提交文件</a><a href="cup-rnn-27-20261218-163853-f18d4c/config.json">配置</a></p></div><div id="run-cup-rnn-7-20261218-163657-7d643f"><p><b>11　rnn · 7</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-rnn-7-20261218-163657-7d643f</small>　
+        <a href="cup-rnn-7-20261218-163657-7d643f/epochs.csv">训练曲线数据</a><a href="cup-rnn-7-20261218-163657-7d643f/dev_errors.csv">逐词错例</a><a href="cup-rnn-7-20261218-163657-7d643f/submission.csv">提交文件</a><a href="cup-rnn-7-20261218-163657-7d643f/config.json">配置</a></p></div><div id="run-cup-rnn-17-20261218-163757-1c4543"><p><b>12　rnn · 17</b>　宽度 64　学习率 0.003　参考实现　CPU reference<br>
+        <small>cup-rnn-17-20261218-163757-1c4543</small>　
+        <a href="cup-rnn-17-20261218-163757-1c4543/epochs.csv">训练曲线数据</a><a href="cup-rnn-17-20261218-163757-1c4543/dev_errors.csv">逐词错例</a><a href="cup-rnn-17-20261218-163757-1c4543/submission.csv">提交文件</a><a href="cup-rnn-17-20261218-163757-1c4543/config.json">配置</a></p></div></section>
+<section><h2>FAST ・x86_64 CPU</h2><p>Linux · PyTorch 2.8.0+cpu · CPU 线程 2 · 4,096 训练 / 512 验证 · 5 轮 · FP32 · cmu39-v1</p>
+<h3>单次提交 · 按验证 PER 从低到高</h3><div class=wrap><table><tr><th>模型 / 种子</th><th>PER %</th><th>整词 %</th><th>长词 PER %</th><th>训练 s</th><th>P50 ms</th><th>P95 ms</th><th>词/秒</th><th>显存 MiB</th><th>参数量</th><th>最佳轮</th></tr>
+<tr><td><span class="tag">前沿</span><a href="#run-fast-cnn-7-20261218-163952-1ed455">01　cnn / 7</a></td>
+        <td class=best>17.12</td><td>39.26</td><td>18.78</td>
+        <td>0.67</td><td>0.087</td><td>0.111</td>
+        <td>143,815</td><td>—</td><td>31,632</td><td>5</td></tr>
+<tr><td><a href="#run-fast-gru-7-20261218-164052-dbc5da">02　gru / 7</a></td>
+        <td class=best>23.88</td><td>24.80</td><td>26.48</td>
+        <td>1.22</td><td>0.205</td><td>0.296</td>
+        <td>86,116</td><td>—</td><td>25,744</td><td>5</td></tr>
+<tr><td><a href="#run-fast-rnn-7-20261218-164049-435526">03　rnn / 7</a></td>
+        <td class=best>24.13</td><td>23.63</td><td>26.20</td>
+        <td>0.95</td><td>0.130</td><td>0.208</td>
+        <td>67,519</td><td>—</td><td>13,200</td><td>5</td></tr>
+<tr><td><a href="#run-fast-bahdanau-7-20261218-163956-a2fe83">04　bahdanau / 7</a></td>
+        <td class=best>27.73</td><td>21.48</td><td>32.30</td>
+        <td>5.06</td><td>1.236</td><td>1.630</td>
+        <td>12,664</td><td>—</td><td>71,593</td><td>5</td></tr>
+<tr><td><a href="#run-fast-mlm-7-20261218-164006-d46e98">05　mlm / 7</a></td>
+        <td class=best>28.28</td><td>17.19</td><td>32.77</td>
+        <td>4.87</td><td>0.224</td><td>0.253</td>
+        <td>31,435</td><td>—</td><td>77,739</td><td>5</td></tr>
+<tr><td><a href="#run-fast-gpt-7-20261218-164011-0403ed">06　gpt / 7</a></td>
+        <td class=best>28.63</td><td>22.46</td><td>35.40</td>
+        <td>4.57</td><td>4.227</td><td>5.244</td>
+        <td>1,328</td><td>—</td><td>76,137</td><td>5</td></tr>
+<tr><td><a href="#run-fast-moe-7-20261218-164020-5fef4d">07　moe / 7</a></td>
+        <td class=best>28.72</td><td>24.41</td><td>35.31</td>
+        <td>6.47</td><td>11.023</td><td>13.370</td>
+        <td>816</td><td>—</td><td>176,113</td><td>5</td></tr>
+<tr><td><a href="#run-fast-ssm-7-20261218-164034-240c06">08　ssm / 7</a></td>
+        <td class=best>30.57</td><td>12.11</td><td>33.43</td>
+        <td>2.70</td><td>0.501</td><td>0.803</td>
+        <td>23,892</td><td>—</td><td>25,632</td><td>4</td></tr>
+<tr><td><a href="#run-fast-lstm-7-20261218-164051-9256f5">09　lstm / 7</a></td>
+        <td class=best>30.60</td><td>11.13</td><td>33.15</td>
+        <td>1.27</td><td>0.214</td><td>0.450</td>
+        <td>72,331</td><td>—</td><td>32,016</td><td>5</td></tr>
+<tr><td><a href="#run-fast-encoder-7-20261218-164003-56829c">10　encoder / 7</a></td>
+        <td class=best>31.62</td><td>12.89</td><td>36.34</td>
+        <td>2.54</td><td>0.213</td><td>0.276</td>
+        <td>27,674</td><td>—</td><td>75,920</td><td>5</td></tr>
+<tr><td><a href="#run-fast-mha-7-20261218-164002-dcd840">11　mha / 7</a></td>
+        <td class=best>33.69</td><td>9.77</td><td>37.75</td>
+        <td>1.05</td><td>0.066</td><td>0.142</td>
+        <td>64,771</td><td>—</td><td>25,744</td><td>5</td></tr>
+<tr><td><a href="#run-fast-seq-7-20261218-163953-014cda">12　seq / 7</a></td>
+        <td class=best>48.14</td><td>8.98</td><td>56.34</td>
+        <td>2.72</td><td>1.116</td><td>1.384</td>
+        <td>17,182</td><td>—</td><td>63,209</td><td>5</td></tr>
+</table></div><p>前沿表示同组没有其他提交同时在 PER 和 P95 上不差且至少一项更好。长词为 9–14 个字母。CPU 显存记为空。单次提交仅作诊断。</p><h3>查看每次实验</h3><div id="run-fast-cnn-7-20261218-163952-1ed455"><p><b>01　cnn · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-cnn-7-20261218-163952-1ed455</small>　
+        <a href="fast-cnn-7-20261218-163952-1ed455/epochs.csv">训练曲线数据</a><a href="fast-cnn-7-20261218-163952-1ed455/dev_errors.csv">逐词错例</a><a href="fast-cnn-7-20261218-163952-1ed455/submission.csv">提交文件</a><a href="fast-cnn-7-20261218-163952-1ed455/config.json">配置</a></p></div><div id="run-fast-gru-7-20261218-164052-dbc5da"><p><b>02　gru · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-gru-7-20261218-164052-dbc5da</small>　
+        <a href="fast-gru-7-20261218-164052-dbc5da/epochs.csv">训练曲线数据</a><a href="fast-gru-7-20261218-164052-dbc5da/dev_errors.csv">逐词错例</a><a href="fast-gru-7-20261218-164052-dbc5da/submission.csv">提交文件</a><a href="fast-gru-7-20261218-164052-dbc5da/config.json">配置</a></p></div><div id="run-fast-rnn-7-20261218-164049-435526"><p><b>03　rnn · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-rnn-7-20261218-164049-435526</small>　
+        <a href="fast-rnn-7-20261218-164049-435526/epochs.csv">训练曲线数据</a><a href="fast-rnn-7-20261218-164049-435526/dev_errors.csv">逐词错例</a><a href="fast-rnn-7-20261218-164049-435526/submission.csv">提交文件</a><a href="fast-rnn-7-20261218-164049-435526/config.json">配置</a></p></div><div id="run-fast-bahdanau-7-20261218-163956-a2fe83"><p><b>04　bahdanau · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-bahdanau-7-20261218-163956-a2fe83</small>　
+        <a href="fast-bahdanau-7-20261218-163956-a2fe83/epochs.csv">训练曲线数据</a><a href="fast-bahdanau-7-20261218-163956-a2fe83/dev_errors.csv">逐词错例</a><a href="fast-bahdanau-7-20261218-163956-a2fe83/submission.csv">提交文件</a><a href="fast-bahdanau-7-20261218-163956-a2fe83/config.json">配置</a></p></div><div id="run-fast-mlm-7-20261218-164006-d46e98"><p><b>05　mlm · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-mlm-7-20261218-164006-d46e98</small>　
+        <a href="fast-mlm-7-20261218-164006-d46e98/epochs.csv">训练曲线数据</a><a href="fast-mlm-7-20261218-164006-d46e98/dev_errors.csv">逐词错例</a><a href="fast-mlm-7-20261218-164006-d46e98/submission.csv">提交文件</a><a href="fast-mlm-7-20261218-164006-d46e98/config.json">配置</a></p></div><div id="run-fast-gpt-7-20261218-164011-0403ed"><p><b>06　gpt · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-gpt-7-20261218-164011-0403ed</small>　
+        <a href="fast-gpt-7-20261218-164011-0403ed/epochs.csv">训练曲线数据</a><a href="fast-gpt-7-20261218-164011-0403ed/dev_errors.csv">逐词错例</a><a href="fast-gpt-7-20261218-164011-0403ed/submission.csv">提交文件</a><a href="fast-gpt-7-20261218-164011-0403ed/config.json">配置</a></p></div><div id="run-fast-moe-7-20261218-164020-5fef4d"><p><b>07　moe · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-moe-7-20261218-164020-5fef4d</small>　
+        <a href="fast-moe-7-20261218-164020-5fef4d/epochs.csv">训练曲线数据</a><a href="fast-moe-7-20261218-164020-5fef4d/dev_errors.csv">逐词错例</a><a href="fast-moe-7-20261218-164020-5fef4d/submission.csv">提交文件</a><a href="fast-moe-7-20261218-164020-5fef4d/config.json">配置</a></p></div><div id="run-fast-ssm-7-20261218-164034-240c06"><p><b>08　ssm · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-ssm-7-20261218-164034-240c06</small>　
+        <a href="fast-ssm-7-20261218-164034-240c06/epochs.csv">训练曲线数据</a><a href="fast-ssm-7-20261218-164034-240c06/dev_errors.csv">逐词错例</a><a href="fast-ssm-7-20261218-164034-240c06/submission.csv">提交文件</a><a href="fast-ssm-7-20261218-164034-240c06/config.json">配置</a></p></div><div id="run-fast-lstm-7-20261218-164051-9256f5"><p><b>09　lstm · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-lstm-7-20261218-164051-9256f5</small>　
+        <a href="fast-lstm-7-20261218-164051-9256f5/epochs.csv">训练曲线数据</a><a href="fast-lstm-7-20261218-164051-9256f5/dev_errors.csv">逐词错例</a><a href="fast-lstm-7-20261218-164051-9256f5/submission.csv">提交文件</a><a href="fast-lstm-7-20261218-164051-9256f5/config.json">配置</a></p></div><div id="run-fast-encoder-7-20261218-164003-56829c"><p><b>10　encoder · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-encoder-7-20261218-164003-56829c</small>　
+        <a href="fast-encoder-7-20261218-164003-56829c/epochs.csv">训练曲线数据</a><a href="fast-encoder-7-20261218-164003-56829c/dev_errors.csv">逐词错例</a><a href="fast-encoder-7-20261218-164003-56829c/submission.csv">提交文件</a><a href="fast-encoder-7-20261218-164003-56829c/config.json">配置</a></p></div><div id="run-fast-mha-7-20261218-164002-dcd840"><p><b>11　mha · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-mha-7-20261218-164002-dcd840</small>　
+        <a href="fast-mha-7-20261218-164002-dcd840/epochs.csv">训练曲线数据</a><a href="fast-mha-7-20261218-164002-dcd840/dev_errors.csv">逐词错例</a><a href="fast-mha-7-20261218-164002-dcd840/submission.csv">提交文件</a><a href="fast-mha-7-20261218-164002-dcd840/config.json">配置</a></p></div><div id="run-fast-seq-7-20261218-163953-014cda"><p><b>12　seq · 7</b>　宽度 64　学习率 0.003　参考实现　CPU fast<br>
+        <small>fast-seq-7-20261218-163953-014cda</small>　
+        <a href="fast-seq-7-20261218-163953-014cda/epochs.csv">训练曲线数据</a><a href="fast-seq-7-20261218-163953-014cda/dev_errors.csv">逐词错例</a><a href="fast-seq-7-20261218-163953-014cda/submission.csv">提交文件</a><a href="fast-seq-7-20261218-163953-014cda/config.json">配置</a></p></div></section>
+<p>训练秒数只统计各轮训练循环。单词延迟按批量 1 计，吞吐按批量 64 计，均排除文件读写、字符串编解码。正式选择优先看 cup 三种子均值。不同硬件和不同预算分开比较。</p></main></html>

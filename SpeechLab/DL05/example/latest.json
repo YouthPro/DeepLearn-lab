@@ -1,0 +1,14 @@
+{
+  "before": "fast-cnn-7-20261223-141823-8ec599",
+  "after": "fast-cnn-7-20261223-141826-c446f5",
+  "better": 88,
+  "worse": 46,
+  "tied": 378,
+  "delta_per_pp": -1.4982467325470195,
+  "paired_bootstrap_95_pp": [
+    -2.2619239392427586,
+    -0.7303790103682551
+  ],
+  "report": "pair_8ec599_c446f5.html",
+  "metrics": "comparisons/8ec599-vs-c446f5/metrics.csv"
+}

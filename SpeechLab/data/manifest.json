@@ -1,0 +1,19 @@
+{
+  "version": "cmu39-v1",
+  "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "eligible": 109276,
+  "split": {
+    "train": {
+      "size": 32768,
+      "sha256": "735f53a1567e9a845523dd9397a924910f321a0eecf87c84367f4c5012bfae57"
+    },
+    "dev": {
+      "size": 2048,
+      "sha256": "a659b36684686316c09fc034981670d0e37e335bda5553cdceb10d02524ae871"
+    },
+    "holdout": {
+      "size": 4096,
+      "sha256": "13d179c8eff3494fed58192222bdf96420e367cda905b70de5f68496dd330c58"
+    }
+  }
+}

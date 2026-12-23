@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SpeechLab//2026//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:深度学习发音挑战
+BEGIN:VEVENT
+UID:pron-20261218-4@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:【衔接】DL04 CNN（120 分钟）
+DESCRIPTION:主题 #03   CNN  /  先学会定位一次错误\n90 分钟
+ 沿用 DL04，补完跨度、可达点和单点扰动。再用 30 分钟
+ 检查新环境，打开 CPU 示例榜，找到一个读错的英文单
+ 词。\n验收  保留一张图与一条预测错误，解释结构可
+ 达和真实影响的区别。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261219-5@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:【衔接】DL05 ResNet 与词嵌入（150 分钟）
+DESCRIPTION:主题 #04–05   ResNet 与词嵌入  /  建立 CNN 基线\n
+ 手写 residual，用负值测试捷径。区分查表与 Word2Vec 训
+ 练目标，比较两对上下文。用字符嵌入和一维卷积跑 cn
+ n，先学会读 CTC 的输出。\n验收  提交 cnn 的 fast 成绩，
+ 记录短词、长词差距。后台可以启动 cup。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261220-6@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:【重点】DL06 RNN（165 分钟）
+DESCRIPTION:主题 #06   RNN  /  递归是否胜过局部窗口？\n手
+ 写 rnn_step，对齐变长序列的逐步状态。跑 rnn，保持数
+ 据、输出头、宽度与 cnn 一致。另用同一模型比较手写
+ 循环与框架的速度。\n验收  交 PER、P95、参数量和两对
+ 错词。分开说明结构差异与实现开销。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261221-7@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:【重点】DL07 LSTM（165 分钟）
+DESCRIPTION:主题 #07   LSTM  /  门控对长词有帮助吗？\n手写 
+ lstm_step，先核对三个门、候选值、h 和 c。用 lstm 对照 r
+ nn，记录 9–14 字母长词的 PER，再检查是哪些音素的错
+ 误减少了。\n验收  若长词改善而总体退步，报告两项
+ 真实数值并给出一种可检验的解释。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261222-8@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:【重点】DL08 GRU（150 分钟）
+DESCRIPTION:主题 #08   GRU  /  能否在更小代价下保留效果？\
+ n补 gru_step，比较三种循环单元。运行 probes.py 看 50 步
+ 梯度。用 cup 在本机复核 cnn、rnn、lstm、gru，将三种子
+ 训练放在后台顺序跑。\n验收  先写速度和质量预测，
+ 再交一张结果表。梯度曲线与发音分数分开解释。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261223-9@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:【重点】DL09 Seq2Seq（150 分钟）
+DESCRIPTION:主题 #09   Seq2Seq  /  一份摘要能否解出全部音素
+ ？\n补 shift，核对起始符、结束符与右移。跑 seq，训练
+ 时给正确前词，验证只给拼写。挑一个有连续错误的长
+ 词，保存预测和标签。\n验收  记录首个错误和后续错
+ 误，说明为何不能用训练损失给不同模型排名。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261224-10@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:【重点】DL10 Bahdanau（165 分钟）
+DESCRIPTION:主题 #10   Bahdanau  /  解码时回看原文有用吗？\n
+ 手写 bahdanau，遮掉补齐位置并检查权重和。跑 bahdanau，
+ 与昨天的 seq 配对，用 compare.py 找出改善最多和退步最
+ 多的词。\n验收  交差值、区间和正反例。若改善只出
+ 现在短词，调整下一次实验假设。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261226-11@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:【重点】DL11 多头自注意力（165 分钟）
+DESCRIPTION:主题 #11   多头自注意力  /  并行读取有什么代
+ 价？\n手写 multihead，核对投影、分头、缩放、遮挡和合
+ 头。跑 mha，与相同 CTC 读出头的 gru 比较。检查单词延
+ 迟和批量吞吐能否同时改进。\n验收  画出每一步张量
+ 形状，记录一次推理速度与批量吞吐排名不同的情形。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261227-12@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:【重点】DL12 Transformer 与 BERT（180 分钟）
+DESCRIPTION:主题 #12–13   Transformer 与 BERT  /  遮字能否帮助
+ 发音？\n补 block，复用残差、归一化与前馈层。先跑 enc
+ oder，再跑 mlm。仅后者额外遮掉约 15% 的字母做重建，
+ 观察验证效果和训练代价。\n验收  报告遮字辅助目标
+ 的收益与代价。画出双向和因果注意力的可见区域。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261228-13@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:【重点】DL13 GPT（180 分钟）
+DESCRIPTION:主题 #14   GPT  /  下一音素预测是否偷看了答案
+ ？\n手写 greedy，跑 gpt。位置对齐后只改未来的音素，
+ 在三个切点验证前缀分数不变。分析一组自由生成轨迹
+ ，并概括 GPT 三代的训练与使用差异。\n验收  交三个切
+ 点的检查、长词 PER 与生成 P95。注意每步重算前缀的成
+ 本。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261229-14@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:【重点】DL14 MoE（150 分钟）
+DESCRIPTION:主题 #15   MoE  /  少算专家能否抵消路由成本？\
+ n补 top2，按分数只调用四名专家中的两名。用 probes.py 
+ 核对参考输出和分配总数。跑 moe 对比 gpt，分别记录参
+ 数量、吞吐和 P95。\n验收  解释一次计算稀疏却没有提
+ 速的可能原因。当天确定复赛候选。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261230-15@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:【重点】DL15 Mamba（150 分钟）
+DESCRIPTION:主题 #16   Mamba  /  保存固定状态能换来什么？\n
+ 补 scan，跑 ssm。核对选择性更新轨迹、单层 KV 等价和
+ 缓存理论表。将候选带入 cup，固定 7、17、27 三个种子
+ ，按顺序完成复赛。\n验收  区分短词验证、长序列理
+ 论与实测时间。冻结候选、代码和三次运行编号。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pron-20261231-16@speechlab.local
+DTSTAMP:20261218T080000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:【重点】DL16 综合验收（150 分钟）
+DESCRIPTION:主题 #06–16   综合验收  /  只交一次最终结果\n
+ 先按验证均值和延迟选型，再用 final 评测锁定的三次
+ 运行。对照纳米 AI 训练和推理图，追踪一个失败例子
+ ，写一页报告并用 5 分钟讲清取舍。\n验收  提交留出 P
+ ER、整词正确率、验证测速和一项下一步实验。留出结
+ 果不再用于调参。
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
