@@ -1,0 +1,61 @@
+{
+  "cmd": "train",
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "profile": "fast",
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "lr": 0.003,
+  "width": 64,
+  "device": "cpu",
+  "batch": 128,
+  "train_n": 4096,
+  "dev_n": 512,
+  "epochs": 5,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "clip": 1,
+  "protocol": "cmu39-v1",
+  "data": {
+    "version": "cmu39-v1",
+    "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "eligible": 109276,
+    "split": {
+      "train": {
+        "size": 32768,
+        "sha256": "735f53a1567e9a845523dd9397a924910f321a0eecf87c84367f4c5012bfae57"
+      },
+      "dev": {
+        "size": 2048,
+        "sha256": "a659b36684686316c09fc034981670d0e37e335bda5553cdceb10d02524ae871"
+      },
+      "holdout": {
+        "size": 4096,
+        "sha256": "13d179c8eff3494fed58192222bdf96420e367cda905b70de5f68496dd330c58"
+      }
+    }
+  },
+  "env": {
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.3.5",
+    "device": "cpu",
+    "accelerator": "x86_64",
+    "cuda": null,
+    "threads": 2
+  },
+  "code": {
+    "model.py": "2dd3d97711ef806c27eab223b7ea5e75bc5ea01d43fb2036c481453db57b705f",
+    "corpus.py": "6e9c83d3acb5a716cbf1e4381ee7faff9b60757fec2b7979636b5e4d4d226083",
+    "evidence.py": "38c6bf6d21634f2d6b3e721f68f97e06c5b815a878ce86b43645c52ef3eca5da",
+    "run.py": "a96a68fd43aec874525a5321141c4fc47ed476f9ad59c99f4dd47c7c5e51542a"
+  }
+}

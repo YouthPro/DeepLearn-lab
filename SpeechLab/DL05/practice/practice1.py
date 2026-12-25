@@ -1,23 +1,40 @@
 import torch
-import torch.nn.functional as F
+from torch import nn
 
-x = torch.tensor([[3, 1, 20, 0], [2, 15, 24, 19]])
-ids = torch.tensor([[7, 7, 0, 7, 2, 2, 8, 9], [1, 1, 2, 0, 2, 3, 3, 4]])
-# TODO 1：判断原始输入中哪些位置是有效字母
 
-valid = x.ne(0)
+class MyRNN(nn.Module):
+    def __init__(self, input_size, hidden_size):
+        super().__init__()
 
-# TODO 2：每一个字母对应两个预测帧
-frame_valid = valid.repeat_interleave(2, dim=1)
+        self.hidden_size = hidden_size
 
-# TODO 3：清除无效位置的预测
-ids = ids.masked_fill(~frame_valid, 0)
+        # TODO 1：定义两个 Linear 层
+        L_input = nn.Linear(input_size, hidden_size, bias=True)
+        L_hidden = nn.Linear(hidden_size, hidden_size, bias=False)
 
-# TODO 4：构造向右移动一位的预测张量
-prev = F.pad(ids[:, :-1], (1, 0))
+    def forward(self, x):
+        # x: [B, T, D]
 
-# TODO 5：判断哪些位置出现了连续重复
-duplicate = ids == prev
+        # TODO 2：获取输入形状
+        B, T, D = x.shape()
+        # TODO 3：初始化隐藏状态
+        hidden_init = x[:, 1, :]
+        # TODO 4：提前完成所有时间步的输入变换
+        hiddens = torch.zeros_like()
+        # TODO 5：逐时间步更新隐藏状态，并保存每一步结果
 
-# TODO 6：将重复的位置清零
-result = ids.masked_fill(duplicate, 0)
+        # TODO 6：将所有隐藏状态组合为序列输出
+
+        return output, h
+
+
+torch.manual_seed(42)
+
+x = torch.randn(3, 14, 64)
+
+model = MyRNN(64, 32)
+
+output, h = model(x)
+
+print(output.shape)
+print(h.shape)

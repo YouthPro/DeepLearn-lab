@@ -1,0 +1,48 @@
+{
+  "run": "fast-seq-7-20261218-163953-014cda",
+  "model": "seq",
+  "profile": "fast",
+  "seed": 7,
+  "width": 64,
+  "lr": 0.003,
+  "batch": 128,
+  "epochs": 5,
+  "train_n": 4096,
+  "dev_n": 512,
+  "protocol": "cmu39-v1",
+  "split": {
+    "train": {
+      "size": 32768,
+      "sha256": "735f53a1567e9a845523dd9397a924910f321a0eecf87c84367f4c5012bfae57"
+    },
+    "dev": {
+      "size": 2048,
+      "sha256": "a659b36684686316c09fc034981670d0e37e335bda5553cdceb10d02524ae871"
+    },
+    "holdout": {
+      "size": 4096,
+      "sha256": "13d179c8eff3494fed58192222bdf96420e367cda905b70de5f68496dd330c58"
+    }
+  },
+  "active": [],
+  "environment": {
+    "torch": "2.8.0+cpu",
+    "python": "3.12.16",
+    "device": "x86_64 CPU",
+    "threads": 2,
+    "cuda": null,
+    "dtype": "float32",
+    "platform": "Linux"
+  },
+  "code": {
+    "board.py": "15b55e4e108fb2f9946256edb009ff92aac267c794f5a4654269410b4070cf2b",
+    "checks.py": "0cfaec3415c2dcf46c028fa170e48bea2e24b32bb46a3b148036d92e90db33fd",
+    "corpus.py": "2911f2a9440e1d858090fb88b5fe31c1c940b328d09b2a391b99566cdd93fc38",
+    "engine.py": "476c7f04908062ffd7a4aa4db776f1267bae823a92f27debff4e49755e767205",
+    "lab.py": "888496d11405cad049b5d2566fa858d619ff62ba12c4d0dc0785e2ff7ea71f76",
+    "models.py": "d5f24fcf4e48c3c524cb101391af6981442f14950898a71099900419a9f9e7c2",
+    "reference.py": "fa1e5daff1e091e46b5a3b46498a3aeb9e05e5c44c5706c807dd6dde4101e5e0",
+    "student.py": "52b4c596382906e5c8c5d876a46de0ad5764ecd3ff5479aae3919486e36844ad"
+  },
+  "note": "CPU fast"
+}
